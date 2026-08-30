@@ -1,0 +1,8 @@
+# The entrant lists are NOT public. They are real people's handles and email
+# addresses, given to receive a newsletter and to follow a channel, not to be
+# published. Available on request instead - see the README.
+*entrants*.txt
+telegram.txt
+newsletter.txt
+paste-*.txt
+*.session

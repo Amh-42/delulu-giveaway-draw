@@ -1,0 +1,35 @@
+{
+  "beacon": "drand mainnet",
+  "chain_hash": "8990e7a9aaed2ffed73dbd7092123d6f289930540d7651336225dc172e51b2ce",
+  "round": 6422838,
+  "round_url": "https://api.drand.sh/public/6422838",
+  "randomness": "1208e5098fff6675c96541937a7e67697330c49bad26c0a8c02df78ab49fd626",
+  "rule": "sort entrants by SHA256(randomness + ':' + normalise(entrant)); normalise = strip, drop leading '@', lowercase; winners = first N",
+  "pools": {
+    "telegram": {
+      "entrants": 69,
+      "winners": 2,
+      "entrant_list_sha256": "899ab53188799ef52b3629712dd68fff8f2a55b043f6fc5da7234a263c8bd23e",
+      "winning_keys": [
+        "072d77151a711526dc6eeeb40dbd18a8119243782fbf3f452b1ca766bf67d715",
+        "0b1b6739cc4e6d657d97e05d6871f1d582721675d55dca07513b603852bdf350"
+      ]
+    },
+    "newsletter": {
+      "entrants": 29,
+      "winners": 2,
+      "entrant_list_sha256": "c384db0837062a1da36706173e5aa6fb8883c8ccbf5f61919ca8f39741d3ec31",
+      "winning_keys": [
+        "0041df7372e652e8fb7cc755f82fc240b12d857706fe727fac86765a6afd631a",
+        "0cce97989185f6582d2e923cd69adbd81c1198274db7789d3448d9f6c40488f7"
+      ]
+    }
+  },
+  "winners_public": {
+    "telegram": [
+      "@semernur",
+      "@a_living_gem"
+    ],
+    "newsletter": "withheld - see README"
+  }
+}
